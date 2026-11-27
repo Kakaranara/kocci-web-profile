@@ -1,4 +1,4 @@
-﻿import Script from "next/script"
+import Script from "next/script"
 import portrait from "../assets/images/fijazah.png"
 
 export default function Home() {
@@ -55,7 +55,7 @@ return <>
 </svg>
 </span>
 </a>
-<a className="textlink" href="https://www.linkedin.com/in/wahyu-koco/">My LinkedIn <span>↓</span>
+<a className="textlink" href="/Resume_WahyuKoco.pdf" download="Resume_WahyuKoco.pdf">Download CV <span>↓</span>
 </a>
 </div>
 <div className="location motion-layer">
@@ -371,14 +371,14 @@ return <>
 </i> 05 / WHAT’S NEXT?</p>
 <h2 className="reveal motion-layer">Your next idea.<br/>Let’s make it <em>real.</em>
 </h2>
-<a className="button primary motion-layer" href="https://wa.me/6283872155420">Start a conversation <span>
+<a className="button primary motion-layer" href="https://wa.me/6285111235420">Start a conversation <span>
 <svg className="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
 <path d="M5 19 19 5M5 5h14v14">
 </path>
 </svg>
 </span>
 </a>
-<a className="email motion-layer" href="https://wa.me/6283872155420">Chat on WhatsApp</a>
+<a className="email motion-layer" href="mailto:wahyukoco.work@gmail.com">Email me</a>
 <div className="socials motion-layer">
 <a href="https://www.linkedin.com/in/wahyu-koco/" target="_blank" rel="noopener">LinkedIn <svg className="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
 <path d="M5 19 19 5M5 5h14v14">
@@ -390,7 +390,7 @@ return <>
 </path>
 </svg>
 </a>
-<a href="https://wa.me/6283872155420" target="_blank" rel="noopener">WhatsApp <svg className="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+<a href="https://wa.me/6285111235420" target="_blank" rel="noopener">WhatsApp <svg className="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
 <path d="M5 19 19 5M5 5h14v14">
 </path>
 </svg>
