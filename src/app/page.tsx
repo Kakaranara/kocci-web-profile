@@ -327,42 +327,21 @@ return <>
 </i> 04 / THE JOURNEY</p>
 <h2 className="reveal">Built on <em>experience.</em>
 </h2>
-<div className="job reveal">
-<span>GENERASI GIGIH</span>
-<div>
-<h3>Mobile team lead</h3>
-<p>Social Commerce</p>
-</div>
-<span>Team project <svg className="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-<path d="M5 19 19 5M5 5h14v14">
-</path>
-</svg>
-</span>
-</div>
-<div className="job reveal">
-<span>THESIS</span>
-<div>
-<h3>Android developer</h3>
-<p>Healtikuy</p>
-</div>
-<span>Research <svg className="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-<path d="M5 19 19 5M5 5h14v14">
-</path>
-</svg>
-</span>
-</div>
-<div className="job reveal">
-<span>INTERNSHIP</span>
-<div>
-<h3>Android developer</h3>
-<p>Bisa Design Academy</p>
-</div>
-<span>Internship <svg className="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-<path d="M5 19 19 5M5 5h14v14">
-</path>
-</svg>
-</span>
-</div>
+{[
+  { dates: "Oct 2023 – Present", role: "Mobile Developer", employer: "PT. MLP Indonesia Trading", type: "Contract" },
+  { dates: "Jun 2023 – Dec 2023", role: "Mobile Engineer", employer: "Goto Impact Foundation", type: "Bootcamp" },
+  { dates: "Aug 2022 – Dec 2022", role: "Independent Study of Android Development", employer: "Dicoding Academy", type: "Bootcamp" },
+  { dates: "Feb 2022 – Jul 2022", role: "Mobile Application Developer", employer: "PT. BISA ARTIFISIAL INDONESIA", type: "Apprenticeship" },
+].map(({ dates, role, employer, type }) => (
+  <div className="job reveal" key={employer}>
+    <span>{dates}</span>
+    <div>
+      <h3>{role}</h3>
+      <p>{employer}</p>
+    </div>
+    <span>{type}</span>
+  </div>
+))}
 </section>
 <div id="contact" className="motion-scene" data-scene="contact">
 <section className="contact wrap scene-stage">
